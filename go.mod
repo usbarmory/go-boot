@@ -10,7 +10,7 @@ require (
 	github.com/hako/durafmt v0.0.0-20210608085754-5c1018a4e16b
 	github.com/u-root/u-root v0.16.0
 	github.com/usbarmory/armory-boot v0.0.0-20260410072034-d4cd302c7f4c
-	github.com/usbarmory/go-net v0.0.0-20261214112424-2a5126a17c40
+	github.com/usbarmory/go-net v0.0.0-20261214115856-124f297af821
 	github.com/usbarmory/tamago v1.27.5
 	golang.org/x/crypto/x509roots/fallback v0.0.0-20260604135805-d37c95e27de6
 	golang.org/x/term v0.46.0
