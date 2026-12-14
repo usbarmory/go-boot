@@ -48,6 +48,7 @@ cat             <path>                   # show file contents
 clear                                    # clear screen
 cpuid           <leaf> <subleaf>         # show CPU capabilities
 date            (time in RFC339 format)? # show/change runtime date and time
+dhcp            <hostname> (debug)?      # start UEFI networking (dynamic)
 efivar          (verbose)?               # list UEFI variables
 dns             <host>                   # resolve domain
 exit,quit                                # exit application
@@ -61,7 +62,7 @@ lspci                                    # list PCI devices
 memmap          (e820)?                  # show UEFI memory map
 mode            <mode>                   # set screen mode
 msr             <hex addr>               # read model-specific register
-net             <ip> <mac> <gw> (debug)? # start UEFI networking
+net             <ip> <mac> <gw> (debug)? # start UEFI networking (static)
 peek            <hex addr> <size>        # memory display (use with caution)
 poke            <hex addr> <hex value>   # memory write   (use with caution)
 protocol        <registry format GUID>   # locate UEFI protocol
