@@ -18,8 +18,8 @@ github.com/pierrec/lz4/v4 v4.1.22 h1:cKFw6uJDK+/gfw5BcDL0JL5aBsAFdsIT18eRtLj7VIU
 github.com/pierrec/lz4/v4 v4.1.22/go.mod h1:gZWDp/Ze/IJXGXf23ltt2EXimqmTUXEy0GFuRQyBid4=
 github.com/rogpeppe/go-internal v1.14.1 h1:UQB4HGPB6osV0SQTLymcB4TgvyWu6ZyliaW0tI/otEQ=
 github.com/rogpeppe/go-internal v1.14.1/go.mod h1:MaRKkUm5W0goXpeCfT7UZI6fk/L7L7so1lCWt35ZSgc=
-github.com/soypat/lneto v0.3.2 h1:iUFeRSq2czT7Db6MMOsAnMCBlKCqvIr941zsNf9dcu0=
-github.com/soypat/lneto v0.3.2/go.mod h1:Be5PjwoYukvHFiUXxpYi8+ppH2F/gw/vjGBvFdv+Ti8=
+github.com/soypat/lneto v0.4.0 h1:oBTcMnhEIBERXmAfwK4uDpItRaF7RiT1K2pljFVxtQc=
+github.com/soypat/lneto v0.4.0/go.mod h1:Be5PjwoYukvHFiUXxpYi8+ppH2F/gw/vjGBvFdv+Ti8=
 github.com/therootcompany/xz v1.0.1 h1:CmOtsn1CbtmyYiusbfmhmkpAAETj0wBIH6kCYaX+xzw=
 github.com/therootcompany/xz v1.0.1/go.mod h1:3K3UH1yCKgBneZYhuQUvJ9HPD19UEXEI0BWbMn8qNMY=
 github.com/u-root/u-root v0.16.0 h1:wY40O83MBVks97+Is0WlFlOPSwKQMIrWP9R1IsrExg8=
@@ -32,6 +32,8 @@ github.com/usbarmory/armory-boot v0.0.0-20260410072034-d4cd302c7f4c h1:BiiEFdNqo
 github.com/usbarmory/armory-boot v0.0.0-20260410072034-d4cd302c7f4c/go.mod h1:Ut0PLSVlEWNDotc43KrCBc1A2mWi+A/py0rvoicUl0I=
 github.com/usbarmory/go-net v0.0.0-20261214115856-124f297af821 h1:hkItBrmvcJKYcxCt23QS41eUYp0E455k2AcOSUbJXF0=
 github.com/usbarmory/go-net v0.0.0-20261214115856-124f297af821/go.mod h1:M/h953ppoklowqWTCaQBqe7P1rzmhXalfZOhqKyM3EI=
+github.com/usbarmory/go-net v0.0.0-20261214131125-ec57ac5b2ddb h1:YZLg8prNRca6Vhl69ZmJXNHT60W9tX2tB9XTnOqRTPg=
+github.com/usbarmory/go-net v0.0.0-20261214131125-ec57ac5b2ddb/go.mod h1:77rSIlIR7zyPcRCBbnP9PANUSJbU1tRg9DfhKdjeMKE=
 github.com/usbarmory/tamago v1.27.5 h1:FIWjWnfpHdIWw/oNUfDdXFnOzBZVHHKuk3WlmpYmplg=
 github.com/usbarmory/tamago v1.27.5/go.mod h1:b21U5w+p2GDthzkYOIIFN5xOxgwR3Yx22L4LBGRWjKg=
 golang.org/x/crypto v0.57.0 h1:3ZVCjf8Ggz7zneR/EHRVx68Ctf+2pmIMP2UFhh9cC6M=
